@@ -110,7 +110,7 @@ body: Form(
                   borderRadius: BorderRadius.circular(8),
                 ),
               ),
-              child: Text("LogIn",style: TextStyle(fontSize: 12),),
+              child: Text("Click here to login",style: TextStyle(fontSize: 12),),
 
             ),
           ),
